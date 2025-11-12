@@ -1,0 +1,3 @@
+extends ResourceInteraction
+
+class_name ExpendResource

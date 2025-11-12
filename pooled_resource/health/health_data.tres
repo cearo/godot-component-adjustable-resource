@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AdjustableResourceData" load_steps=2 format=3 uid="uid://rfe0wiokp742"]
+
+[ext_resource type="Script" path="res://components/adjustable_resources/adjustable_resource_data.gd" id="1_hhe56"]
+
+[resource]
+script = ExtResource("1_hhe56")
+_max_resource = 10
+_min_resource = 0
+_starting_resource_value = 10
+_available_resource = 0
+_total_resource = 0
+_expended_resource = 0
+_refunded_resource = 0

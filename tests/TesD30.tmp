@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dvw83xp2faj50"]
+
+[ext_resource type="Script" path="res://tests/health_test.gd" id="1_7yejr"]
+[ext_resource type="Script" path="res://tests/event_type_test.gd" id="4_5hxgd"]
+
+[node name="HealthTest" type="Node2D"]
+script = ExtResource("1_7yejr")
+
+[node name="EventTypeTest" type="Node" parent="."]
+script = ExtResource("4_5hxgd")

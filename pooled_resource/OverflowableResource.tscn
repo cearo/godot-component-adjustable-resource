@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8beg7b07sae6"]
+
+[ext_resource type="Script" path="res://components/adjustable_resources/pooled_resource/overflowable_resource.gd" id="1_2q2gi"]
+
+[node name="OverflowableResource" type="Node"]
+script = ExtResource("1_2q2gi")
